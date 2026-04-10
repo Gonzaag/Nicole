@@ -1,0 +1,301 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww25400\viewh12780\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="es-CL">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>AURA GLOW | Multi-Stick 3-en-1</title>\
+    <script src="https://cdn.tailwindcss.com"></script>\
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=DMSans:wght@400;700&display=swap" rel="stylesheet">\
+    <style>\
+        body \{\
+            font-family: 'Plus Jakarta Sans', sans-serif;\
+            color: #1a1a1a;\
+            background-color: #ffffff;\
+        \}\
+\
+        .product-gradient \{\
+            background: linear-gradient(180deg, #fff5f5 0%, #ffffff 100%);\
+        \}\
+\
+        .btn-primary \{\
+            background-color: #000;\
+            color: #fff;\
+            transition: all 0.3s ease;\
+            font-weight: 600;\
+            letter-spacing: 0.05em;\
+        \}\
+\
+        .btn-primary:hover \{\
+            background-color: #d4a3a3;\
+            transform: scale(1.02);\
+        \}\
+\
+        .tone-circle \{\
+            width: 32px;\
+            height: 32px;\
+            border-radius: 50%;\
+            cursor: pointer;\
+            transition: transform 0.2s;\
+            border: 2px solid transparent;\
+        \}\
+\
+        .tone-circle:hover \{\
+            transform: scale(1.1);\
+        \}\
+\
+        .tone-circle.active \{\
+            border-color: #000;\
+        \}\
+\
+        .benefit-card \{\
+            background: #fdfbfb;\
+            padding: 2rem;\
+            border-radius: 1rem;\
+            text-align: center;\
+        \}\
+\
+        /* Gallery Layout */\
+        .shop-grid \{\
+            display: grid;\
+            grid-template-columns: repeat(4, 1fr);\
+            gap: 1rem;\
+        \}\
+\
+        @media (max-width: 768px) \{\
+            .shop-grid \{\
+                grid-template-columns: repeat(2, 1fr);\
+            \}\
+        \}\
+\
+        .nav-link \{\
+            font-weight: 600;\
+            font-size: 0.85rem;\
+            text-transform: uppercase;\
+            letter-spacing: 0.1em;\
+        \}\
+\
+        .sticky-bar \{\
+            position: sticky;\
+            top: 0;\
+            z-index: 100;\
+            background: white;\
+            border-bottom: 1px solid #eee;\
+        \}\
+    </style>\
+</head>\
+<body>\
+\
+    <!-- Promo Bar -->\
+    <div class="bg-black text-white text-[10px] py-2 text-center uppercase tracking-[0.2em] font-bold">\
+        Env\'edo gratis en compras sobre $30.000 \'95 Hecho en Chile \uc0\u55356 \u56808 \u55356 \u56817 \
+    </div>\
+\
+    <!-- Navigation -->\
+    <nav class="sticky-bar px-6 py-4">\
+        <div class="container mx-auto flex justify-between items-center">\
+            <div class="flex space-x-6">\
+                <a href="#" class="nav-link">Tienda</a>\
+                <a href="#" class="nav-link">Sets</a>\
+            </div>\
+            <a href="#" class="text-3xl font-extrabold tracking-tighter uppercase">AuraGlow</a>\
+            <div class="flex space-x-6 items-center">\
+                <a href="#" class="nav-link hidden md:block">Login</a>\
+                <div class="relative">\
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>\
+                    <span class="absolute -top-2 -right-2 bg-rose-400 text-white text-[10px] rounded-full w-4 h-4 flex items-center justify-center">0</span>\
+                </div>\
+            </div>\
+        </div>\
+    </nav>\
+\
+    <!-- Hero / Product Page Layout -->\
+    <section class="container mx-auto px-6 py-12 lg:py-20">\
+        <div class="grid lg:grid-cols-2 gap-16 items-start">\
+            \
+            <!-- Product Images -->\
+            <div class="space-y-4">\
+                <div class="aspect-square bg-gray-100 overflow-hidden rounded-2xl">\
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1200&q=90" alt="" class="w-full h-full object-cover">\
+                </div>\
+                <div class="grid grid-cols-4 gap-4">\
+                    <div class="aspect-square bg-gray-50 rounded-lg overflow-hidden cursor-pointer border-2 border-black">\
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=300&q=80" alt="" class="w-full h-full object-cover">\
+                    </div>\
+                    <div class="aspect-square bg-gray-50 rounded-lg overflow-hidden cursor-pointer hover:opacity-80 transition">\
+                        <img src="https://images.unsplash.com/photo-1512496015851-a1dc8a478330?auto=format&fit=crop&w=300&q=80" alt="" class="w-full h-full object-cover">\
+                    </div>\
+                    <div class="aspect-square bg-gray-50 rounded-lg overflow-hidden cursor-pointer hover:opacity-80 transition">\
+                        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=300&q=80" alt="" class="w-full h-full object-cover">\
+                    </div>\
+                    <div class="aspect-square bg-gray-50 rounded-lg overflow-hidden cursor-pointer hover:opacity-80 transition">\
+                        <img src="https://images.unsplash.com/photo-1583243552641-57d767106827?auto=format&fit=crop&w=300&q=80" alt="" class="w-full h-full object-cover">\
+                    </div>\
+                </div>\
+            </div>\
+\
+            <!-- Product Info -->\
+            <div class="lg:sticky lg:top-32">\
+                <nav class="flex text-[10px] uppercase tracking-widest text-gray-400 mb-4">\
+                    <a href="#">Tienda</a> <span class="mx-2">/</span> <a href="#">Rostro</a> <span class="mx-2">/</span> <span class="text-black">Multi-Stick</span>\
+                </nav>\
+                <h1 class="text-5xl font-extrabold mb-2 uppercase italic tracking-tighter">Aura Glow Stick</h1>\
+                <p class="text-xl text-gray-500 mb-6">Rubor, Labial y Sombra 3-en-1</p>\
+                \
+                <div class="flex items-center space-x-2 mb-8">\
+                    <div class="flex text-yellow-400">\
+                        \uc0\u9733 \u9733 \u9733 \u9733 \u9733 \
+                    </div>\
+                    <span class="text-sm font-bold">(128 rese\'f1as)</span>\
+                </div>\
+\
+                <div class="text-3xl font-bold mb-8">$14.990</div>\
+\
+                <!-- Selectores -->\
+                <div class="mb-8">\
+                    <p class="text-xs font-bold uppercase mb-4 tracking-widest">Selecciona tu tono: <span class="text-gray-400 ml-2" id="tone-name">Andes Rose</span></p>\
+                    <div class="flex space-x-3">\
+                        <div class="tone-circle active" style="background-color: #e8d5d5;"></div>\
+                        <div class="tone-circle" style="background-color: #d88a8a;"></div>\
+                        <div class="tone-circle" style="background-color: #b56b6b;"></div>\
+                        <div class="tone-circle" style="background-color: #f2c1b1;"></div>\
+                    </div>\
+                </div>\
+\
+                <div class="flex flex-col space-y-4 mb-12">\
+                    <button class="btn-primary py-5 rounded-full text-lg shadow-xl shadow-rose-100">A\'d1ADIR A LA BOLSA</button>\
+                    <p class="text-[10px] text-center text-gray-400 uppercase tracking-widest">Paga en 3 cuotas sin inter\'e9s con MercadoPago</p>\
+                </div>\
+\
+                <div class="border-t border-gray-100 pt-8 space-y-6">\
+                    <details class="group" open>\
+                        <summary class="flex justify-between items-center cursor-pointer list-none font-bold text-sm uppercase tracking-widest">\
+                            Descripci\'f3n del producto\
+                            <span class="group-open:rotate-180 transition-transform">\uc0\u8595 </span>\
+                        </summary>\
+                        <p class="text-sm text-gray-600 mt-4 leading-relaxed">\
+                            Nuestra f\'f3rmula multiuso definitiva. Un stick cremoso que se funde con la piel para un acabado natural y luminoso. Enriquecido con Maqui chileno para nutrir mientras aporta color.\
+                        </p>\
+                    </details>\
+                    <details class="group">\
+                        <summary class="flex justify-between items-center cursor-pointer list-none font-bold text-sm uppercase tracking-widest">\
+                            C\'f3mo aplicar\
+                            <span class="group-open:rotate-180 transition-transform">\uc0\u8595 </span>\
+                        </summary>\
+                        <p class="text-sm text-gray-600 mt-4 leading-relaxed text-justified">\
+                            Desliza suavemente sobre las mejillas, labios o p\'e1rpados. Difumina con las yemas de los dedos para un look suave o utiliza una brocha densa para mayor intensidad.\
+                        </p>\
+                    </details>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Proof / Benefits -->\
+    <section class="bg-stone-50 py-20">\
+        <div class="container mx-auto px-6">\
+            <div class="grid md:grid-cols-3 gap-8">\
+                <div class="benefit-card">\
+                    <div class="text-3xl mb-4">\uc0\u55356 \u57155 </div>\
+                    <h3 class="font-bold uppercase text-xs tracking-widest mb-2">F\'f3rmula Limpia</h3>\
+                    <p class="text-sm text-gray-500">Sin parabenos, sulfatos ni fragancias sint\'e9ticas.</p>\
+                </div>\
+                <div class="benefit-card">\
+                    <div class="text-3xl mb-4">\uc0\u55357 \u56368 </div>\
+                    <h3 class="font-bold uppercase text-xs tracking-widest mb-2">Cruelty Free</h3>\
+                    <p class="text-sm text-gray-500">Nunca testeado en animales. Certificaci\'f3n local.</p>\
+                </div>\
+                <div class="benefit-card">\
+                    <div class="text-3xl mb-4">\uc0\u55356 \u57300 \u65039 </div>\
+                    <h3 class="font-bold uppercase text-xs tracking-widest mb-2">Orgullo Local</h3>\
+                    <p class="text-sm text-gray-500">Desarrollado y envasado en Santiago de Chile.</p>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Galer\'eda Real (Shop the Look) -->\
+    <section class="py-24">\
+        <div class="container mx-auto px-6 text-center">\
+            <h2 class="text-3xl font-extrabold mb-12 uppercase italic">Resultados Reales</h2>\
+            <div class="shop-grid">\
+                <div class="relative group">\
+                    <img src="https://images.unsplash.com/photo-1512496015851-a1dc8a478330?auto=format&fit=crop&w=600&q=80" alt="" class="w-full aspect-[3/4] object-cover rounded-xl">\
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition flex items-end p-4 rounded-xl">\
+                        <span class="text-white text-[10px] font-bold uppercase tracking-widest">Ver Look</span>\
+                    </div>\
+                </div>\
+                <div class="relative group">\
+                    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80" alt="" class="w-full aspect-[3/4] object-cover rounded-xl">\
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition flex items-end p-4 rounded-xl">\
+                        <span class="text-white text-[10px] font-bold uppercase tracking-widest">Ver Look</span>\
+                    </div>\
+                </div>\
+                <div class="relative group">\
+                    <img src="https://images.unsplash.com/photo-1583243552641-57d767106827?auto=format&fit=crop&w=600&q=80" alt="" class="w-full aspect-[3/4] object-cover rounded-xl">\
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition flex items-end p-4 rounded-xl">\
+                        <span class="text-white text-[10px] font-bold uppercase tracking-widest">Ver Look</span>\
+                    </div>\
+                </div>\
+                <div class="relative group">\
+                    <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=600&q=80" alt="" class="w-full aspect-[3/4] object-cover rounded-xl">\
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition flex items-end p-4 rounded-xl">\
+                        <span class="text-white text-[10px] font-bold uppercase tracking-widest">Ver Look</span>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Footer Tienda -->\
+    <footer class="bg-black text-white pt-20 pb-10">\
+        <div class="container mx-auto px-6">\
+            <div class="grid md:grid-cols-4 gap-12 mb-20">\
+                <div>\
+                    <div class="text-2xl font-black uppercase italic tracking-tighter mb-6">AuraGlow</div>\
+                    <p class="text-xs text-gray-400 leading-loose">Cosm\'e9tica de alto rendimiento dise\'f1ada en Chile.</p>\
+                </div>\
+                <div>\
+                    <h4 class="text-[10px] font-bold uppercase tracking-widest mb-6">Atenci\'f3n al Cliente</h4>\
+                    <ul class="text-[10px] space-y-4 uppercase tracking-widest text-gray-400">\
+                        <li><a href="#" class="hover:text-white transition">Seguimiento</a></li>\
+                        <li><a href="#" class="hover:text-white transition">Devoluciones</a></li>\
+                        <li><a href="#" class="hover:text-white transition">Contacto</a></li>\
+                    </ul>\
+                </div>\
+                <div>\
+                    <h4 class="text-[10px] font-bold uppercase tracking-widest mb-6">Nosotros</h4>\
+                    <ul class="text-[10px] space-y-4 uppercase tracking-widest text-gray-400">\
+                        <li><a href="#" class="hover:text-white transition">Nuestra Historia</a></li>\
+                        <li><a href="#" class="hover:text-white transition">Puntos de Venta</a></li>\
+                        <li><a href="#" class="hover:text-white transition">Sustentabilidad</a></li>\
+                    </ul>\
+                </div>\
+                <div>\
+                    <h4 class="text-[10px] font-bold uppercase tracking-widest mb-6">Suscr\'edbete</h4>\
+                    <p class="text-[10px] text-gray-400 mb-4 uppercase">10% OFF en tu primera compra</p>\
+                    <form class="flex border-b border-gray-600 pb-2">\
+                        <input type="email" placeholder="Email" class="bg-transparent text-[10px] w-full focus:outline-none uppercase">\
+                        <button type="submit" class="text-[10px] font-bold">Unirse</button>\
+                    </form>\
+                </div>\
+            </div>\
+            <div class="border-t border-gray-900 pt-8 flex justify-between items-center text-[8px] text-gray-500 uppercase tracking-widest">\
+                <p>&copy; 2026 AuraGlow Studio Chile.</p>\
+                <div class="flex space-x-6">\
+                    <span>Instagram</span>\
+                    <span>TikTok</span>\
+                </div>\
+            </div>\
+        </div>\
+    </footer>\
+\
+</body>\
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\tx18360\pardirnatural\partightenfactor0
+\cf0 </html>}
